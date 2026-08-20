@@ -5,7 +5,14 @@ header {
   margin: 0;
   border-radius: 5px;
 }
-
+main {
+  padding: 20px;
+  background-color: #f5f5f5;
+  border-radius: 5px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+  font-size: 30px;
+}
 
 ul {
   display: flex;               /* aligne les li horizontalement */
@@ -24,4 +31,13 @@ ul li a {
 #accueil{
   text-align: center;
   padding: 20px;
+}
+
+#a-propos{
+  text-align: center;
+  padding: 20px;
+  margin-block:0;
+  background-color: #d14f4f;
+  font-weight: bold;
+  
 }
